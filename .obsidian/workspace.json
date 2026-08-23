@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "438666f214798cce",
+    "type": "split",
+    "children": [
+      {
+        "id": "86eadafa3b96ee64",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c9ea122045cfb8a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Prerequisites/Arithmetic/Homework/07. class six p2 homework/homework.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "homework"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e4ef6ec676039fd6",
+    "type": "split",
+    "children": [
+      {
+        "id": "8983dd09025ce501",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "553f433728d982a9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2d0808d61deb444f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "828e2901a7a80458",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 311.5
+  },
+  "right": {
+    "id": "8844351698793f5b",
+    "type": "split",
+    "children": [
+      {
+        "id": "73bbd34dda18d22d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e904b9091fe5daa4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "OSSU Curriculum.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for OSSU Curriculum"
+            }
+          },
+          {
+            "id": "f788523a9a2dd14d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "OSSU Curriculum.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from OSSU Curriculum"
+            }
+          },
+          {
+            "id": "206b5ecf7965311e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e13db24610e396dc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "3351021f29cc5a24",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "OSSU Curriculum.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of OSSU Curriculum"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c9ea122045cfb8a7",
+  "lastOpenFiles": [
+    "Prerequisites/Arithmetic/07. Class Six - Part II/Division of Whole Numbers - Part II.md",
+    "Prerequisites/Arithmetic/Homework/06. class six p1 homework/homework.md",
+    "Prerequisites/Arithmetic/Homework/06. class six p1 homework/screen11.jpg",
+    "Prerequisites/Arithmetic/Homework/05. class five homework/screen07.jpg",
+    "Prerequisites/Arithmetic/Homework/05. class five homework/homework.md",
+    "Prerequisites/Arithmetic/Homework/03. class three homework/screen05.jpg",
+    "Prerequisites/Arithmetic/Homework/03. class three homework/screen06.jpg",
+    "Prerequisites/Arithmetic/Homework/04. class four homework/screen07.jpg",
+    "Prerequisites/Arithmetic/Homework/06. class six p1 homework/screen08.jpg",
+    "Prerequisites/Arithmetic/Homework/06. class six p1 homework/screen09.jpg",
+    "Prerequisites/Arithmetic/06. Class Six - Part I/Division of Whole Numbers - Part I.md",
+    "Prerequisites/Arithmetic/Homework/07. class six p2 homework/homework.md",
+    "Prerequisites/Arithmetic/Homework/07. class six p2 homework",
+    "Prerequisites/Arithmetic/Homework/06. class six p1 homework",
+    "Prerequisites/Arithmetic/07. Class Six - Part II",
+    "Prerequisites/Arithmetic/06. Class Six - Part I",
+    "Prerequisites/Arithmetic/05. Class Five/Untitled",
+    "Prerequisites/Arithmetic/05. Class Five/Multiplying Multi-Digit Whole Numbers.md",
+    "OSSU Curriculum.md",
+    "Prerequisites/Arithmetic/Homework/04. class four homework/homework.md",
+    "Prerequisites/Arithmetic/Homework/05. class five homework",
+    "Prerequisites/Arithmetic/05. Class Five",
+    "Prerequisites/Arithmetic/04. Class Four/Multiplication Facts and Table.md",
+    "Prerequisites/Arithmetic/Homework/03. class three homework/homework.md",
+    "Prerequisites/Arithmetic/Homework/04. class four homework",
+    "Prerequisites/Arithmetic/04. Class Four",
+    "Prerequisites/Arithmetic/03. Class Three/Untitled",
+    "Prerequisites/Arithmetic/03. Class Three/Subtracting Whole Numbers.md",
+    "Prerequisites/Arithmetic/Homework/02. class two homework/screen04.jpg",
+    "Prerequisites/Arithmetic/Homework/02. class two homework/homework.md",
+    "Prerequisites/Arithmetic/02. Class Two/Adding Whole Numbers.md",
+    "Prerequisites/Arithmetic/01. Class One/numbers_place_name_value.jpg",
+    "Prerequisites/Arithmetic/01. Class One/Introduction to Numbers.md",
+    "Prerequisites/Arithmetic/Homework/01. class one homework/homework.md",
+    "Prerequisites/Arithmetic/Homework/01. class one homework/screen_4.jpg"
+  ]
+}
